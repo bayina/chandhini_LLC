@@ -1,0 +1,28 @@
+{
+  "name": "Chandhini Software Solutions LLC",
+  "short_name": "Chandhini",
+  "description": "Full-Stack. Full-Scale. Future-Ready. Independent software engineering services in Overland Park, KS.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0F1E",
+  "theme_color": "#4F46E5",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/assets/favicon/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/favicon/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

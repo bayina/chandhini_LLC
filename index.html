@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══ Primary SEO ═══ -->
+  <title>Chandhini Software Solutions LLC — Full-Stack. Full-Scale. Future-Ready.</title>
+  <meta name="description" content="Independent software engineering services in Overland Park, KS. Full-stack web, mobile apps, APIs, cloud infrastructure, AI/ML, and technical consulting for small businesses and local service companies." />
+  <meta name="author" content="Chandhini Software Solutions LLC" />
+  <link rel="canonical" href="https://chandhini.com/" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- ═══ Open Graph ═══ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://chandhini.com/" />
+  <meta property="og:title" content="Chandhini Software Solutions LLC — Full-Stack. Full-Scale. Future-Ready." />
+  <meta property="og:description" content="End-to-end software engineering for businesses ready to scale — from the first pixel to the final pipeline." />
+  <meta property="og:image" content="https://chandhini.com/assets/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Chandhini Software Solutions LLC" />
+
+  <!-- ═══ Twitter Card ═══ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chandhini Software Solutions LLC" />
+  <meta name="twitter:description" content="End-to-end software engineering for businesses ready to scale — from the first pixel to the final pipeline." />
+  <meta name="twitter:image" content="https://chandhini.com/assets/img/og-image.png" />
+
+  <!-- ═══ Favicon ═══ -->
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon/favicon-32x32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="assets/favicon/site.webmanifest" />
+  <meta name="theme-color" content="#4F46E5" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0A0F1E" media="(prefers-color-scheme: dark)" />
+
+  <!-- ═══ Google Fonts — Inter ═══ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- ═══ Stylesheet ═══ -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- ═══ JSON-LD Structured Data ═══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Chandhini Software Solutions LLC",
+    "description": "Independent software engineering services specializing in full-stack web development, mobile apps, API design, cloud infrastructure, UI/UX, data engineering, AI/ML integration, and technical consulting.",
+    "url": "https://chandhini.com",
+    "email": "admin@chandhini.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Overland Park",
+      "addressRegion": "KS",
+      "addressCountry": "US"
+    },
+    "areaServed": { "@type": "Country", "name": "United States" },
+    "serviceType": [
+      "Full-Stack Web Development",
+      "Mobile App Development",
+      "API Design and Backend Systems",
+      "Cloud Infrastructure and DevOps",
+      "UI/UX Design and Prototyping",
+      "Data Engineering and Pipelines",
+      "AI/ML Integration",
+      "Technical Consulting and Architecture Review"
+    ],
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ═══ Skip to Content (Accessibility) ═══ -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ════════════════════════════════════════
+       HEADER / NAV
+  ════════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+
+      <!-- Brand -->
+      <a href="#" class="nav-brand" aria-label="Chandhini Software Solutions LLC — Home">
+        <svg class="nav-logo" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="18" cy="18" r="16.5" stroke="var(--accent)" stroke-width="2"/>
+          <path d="M25 11.5C22.8 9.9 20.1 9 17.2 9C11.6 9 7 13.5 7 18C7 22.5 11.6 27 17.2 27C20.1 27 22.8 26.1 25 24.5"
+                stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="25" cy="11.5" r="2.5" fill="var(--accent-light)"/>
+          <circle cx="25" cy="24.5" r="2.5" fill="var(--accent-light)"/>
+          <circle cx="18" cy="18" r="2" fill="var(--accent)"/>
+        </svg>
+        <span class="nav-brand-text">
+          <span class="nav-brand-name">Chandhini</span>
+          <span class="nav-brand-sub">Software Solutions</span>
+        </span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#work"     class="nav-link">Work</a></li>
+        <li><a href="#process"  class="nav-link">Process</a></li>
+        <li><a href="#faq"      class="nav-link">FAQ</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle"
+                aria-label="Switch to dark mode" title="Toggle color theme">
+          <!-- Sun (shown in dark mode) -->
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1"  x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22"   x2="5.64"  y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1"  y1="12" x2="3"  y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22"  y1="19.78" x2="5.64"  y2="18.36"/>
+            <line x1="18.36" y1="5.64"  x2="19.78" y2="4.22"/>
+          </svg>
+          <!-- Moon (shown in light mode) -->
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <a href="mailto:admin@chandhini.com?subject=Project%20Inquiry%20%E2%80%94%20Chandhini%20Software%20Solutions"
+           class="btn btn-primary btn-sm">
+          Get in Touch
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger -->
+      <button class="menu-toggle" id="menuToggle"
+              aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="hamburger" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+
+    </nav>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog"
+         aria-label="Mobile navigation" aria-hidden="true">
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="#services" class="mobile-nav-link">Services</a></li>
+        <li><a href="#work"     class="mobile-nav-link">Work</a></li>
+        <li><a href="#process"  class="mobile-nav-link">Process</a></li>
+        <li><a href="#faq"      class="mobile-nav-link">FAQ</a></li>
+        <li><a href="#contact"  class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <a href="mailto:admin@chandhini.com?subject=Project%20Inquiry%20%E2%80%94%20Chandhini%20Software%20Solutions"
+         class="btn btn-primary btn-full">
+        Start a Conversation
+      </a>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════════
+       MAIN CONTENT
+  ════════════════════════════════════════ -->
+  <main id="main">
+
+    <!-- ══════════ HERO ══════════ -->
+    <section class="hero" id="hero" aria-labelledby="hero-headline">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-badge anim-fade-up">
+          <span class="badge-pulse" aria-hidden="true"></span>
+          Available for new engagements &nbsp;·&nbsp; Overland Park, KS
+        </div>
+
+        <h1 class="hero-headline anim-fade-up" id="hero-headline">
+          Full-Stack.<br />
+          Full-Scale.<br />
+          <em class="text-accent">Future-Ready.</em>
+        </h1>
+
+        <p class="hero-sub anim-fade-up">
+          End-to-end software engineering for businesses ready to grow —<br class="break-desktop" />
+          from the first pixel to the final pipeline.
+        </p>
+
+        <div class="hero-cta anim-fade-up">
+          <a href="mailto:admin@chandhini.com?subject=Project%20Inquiry%20%E2%80%94%20Chandhini%20Software%20Solutions&body=Hello%2C%0A%0AI%27d%20like%20to%20discuss%20a%20software%20project%20with%20Chandhini%20Software%20Solutions.%0A%0AProject%20overview%3A%0A%0ATimeline%3A%0A%0ABudget%20range%3A%0A%0AThank%20you"
+             class="btn btn-primary btn-lg" id="heroEmailBtn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            Start a Conversation
+          </a>
+          <a href="#services" class="btn btn-ghost btn-lg">
+            Explore Services
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+        </div>
+
+        <ul class="hero-trust anim-fade-up" aria-label="Key highlights" role="list">
+          <li class="trust-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            8 service domains
+          </li>
+          <li class="trust-sep" aria-hidden="true">·</li>
+          <li class="trust-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            Full-stack expertise
+          </li>
+          <li class="trust-sep" aria-hidden="true">·</li>
+          <li class="trust-item">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            End-to-end delivery
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ══════════ SERVICES ══════════ -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <p class="section-label">What We Do</p>
+          <h2 class="section-title" id="services-heading">Comprehensive Software Engineering</h2>
+          <p class="section-desc">
+            From front-end interfaces to back-end infrastructure — one trusted partner
+            for your entire technology stack.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <!-- 1. Full-Stack Web -->
+          <article class="service-card reveal" aria-labelledby="svc-web">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3 class="service-title" id="svc-web">Full-Stack Web Development</h3>
+            <p class="service-desc">
+              Scalable, performant web applications built with modern frameworks —
+              from landing pages to complex SaaS platforms, delivered production-ready.
+            </p>
+            <div class="chip-group" aria-label="Technologies">
+              <span class="chip">React</span>
+              <span class="chip">Next.js</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">PostgreSQL</span>
+            </div>
+          </article>
+
+          <!-- 2. Mobile -->
+          <article class="service-card reveal" aria-labelledby="svc-mobile">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                <line x1="12" y1="18" x2="12.01" y2="18"/>
+              </svg>
+            </div>
+            <h3 class="service-title" id="svc-mobile">Mobile App Development</h3>
+            <p class="service-desc">
+              Native-quality iOS and Android apps with shared codebases. User-centric
+              design meets enterprise-grade reliability for on-the-go teams.
+            </p>
+            <div class="chip-group" aria-label="Technologies">
+              <span class="chip">React Native</span>
+              <span class="chip">Flutter</span>
+              <span class="chip">iOS</span>
+              <span class="chip">Android</span>
+            </div>
+          </article>
+
+          <!-- 3. API / Backend -->
+          <article class="service-card reveal" aria-labelledby="svc-api">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2"  width="20" height="8" rx="2" ry="2"/>
+                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+                <line x1="6" y1="6"  x2="6.01" y2="6"/>
+                <line x1="6" y1="18" x2="6.01" y2="18"/>
+              </svg>
+            </div>
+            <h3 class="service-title" id="svc-api">API Design &amp; Backend Systems</h3>
+            <p class="service-desc">
+              Robust, well-documented APIs and distributed back-end systems architected
+              for scale, security, and long-term maintainability.
+            </p>
+            <div class="chip-group" aria-label="Technologies">
+              <span class="chip">REST</span>
+              <span class="chip">GraphQL</span>
+              <span class="chip">Python</span>
+              <span class="chip">Microservices</span>
+            </div>
+          </article>
+
+          <!-- 4. Cloud / DevOps -->
+          <article class="service-card reveal" aria-labelledby="svc-cloud">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+              </svg>
+            </div>
+            <h3 class="service-title" id="svc-cloud">Cloud Infrastructure &amp; DevOps</h3>
+            <p class="service-desc">
+              Cloud-native infrastructure design and automated deployment pipelines.
+              Reliable, cost-optimized, and production-hardened from day one.
+            </p>
+            <div class="chip-group" aria-label="Technologies">
+              <span class="chip">AWS</span>
+              <span class="chip">GCP</span>
+              <span class="chip">Docker</span>
+              <span class="chip">CI/CD</span>
+            </div>
+          </article>
+
+          <!-- 5. UI/UX -->
+          <article class="service-card reveal" aria-labelledby="svc-design">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 17 12 22 22 17"/>
+                <polyline points="2 12 12 17 22 12"/>
+              </svg>
+            </div>
+            <h3 class="service-title" id="svc-design">UI/UX Design &amp; Prototyping</h3>
+            <p class="service-desc">
+              Research-backed interface design that converts and delights. From wireframes
+              to pixel-perfect, accessible implementations built to WCAG standards.
+            </p>
+            <div class="chip-group" aria-label="Technologies">
+              <span class="chip">Figma</span>
+              <span class="chip">Design Systems</span>
+              <span class="chip">WCAG</span>
+              <span class="chip">Prototyping</span>
+            </div>
+          </article>
+
+          <!-- 6. Data Engineering -->
+          <article class="service-card reveal" aria-labelledby="svc-data">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+              </svg>
+            </div>
+            <h3 class="service-title" id="svc-data">Data Engineering &amp; Pipelines</h3>
+            <p class="service-desc">
+              End-to-end data infrastructure — ETL pipelines, warehouses, and BI dashboards
+              that surface the insights your business needs to move faster.
+            </p>
+            <div class="chip-group" aria-label="Technologies">
+              <span class="chip">ETL</span>
+              <span class="chip">Airflow</span>
+              <span class="chip">Snowflake</span>
+              <span class="chip">dbt</span>
+            </div>
+          </article>
+
+          <!-- 7. AI/ML -->
+          <article class="service-card reveal" aria-labelledby="svc-ai">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.46 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"/>
+                <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.46 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"/>
+              </svg>
+            </div>
+            <h3 class="service-title" id="svc-ai">AI/ML Integration</h3>
+            <p class="service-desc">
+              Practical AI that solves real business problems — LLM-powered features,
+              custom model pipelines, and intelligent automation built into your product.
+            </p>
+            <div class="chip-group" aria-label="Technologies">
+              <span class="chip">LLMs</span>
+              <span class="chip">OpenAI</span>
+              <span class="chip">LangChain</span>
+              <span class="chip">Python</span>
+            </div>
+          </article>
+
+          <!-- 8. Technical Consulting -->
+          <article class="service-card reveal" aria-labelledby="svc-consult">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+              </svg>
+            </div>
+            <h3 class="service-title" id="svc-consult">Technical Consulting &amp; Architecture</h3>
+            <p class="service-desc">
+              Expert review of your technology strategy — code audits, architecture
+              assessments, and actionable roadmaps to reduce technical debt and risk.
+            </p>
+            <div class="chip-group" aria-label="Topics">
+              <span class="chip">Architecture Review</span>
+              <span class="chip">Code Audit</span>
+              <span class="chip">Roadmapping</span>
+            </div>
+          </article>
+
+        </div><!-- /services-grid -->
+      </div>
+    </section>
+
+    <!-- ══════════ WORK / PORTFOLIO ══════════ -->
+    <section class="section section-alt" id="work" aria-labelledby="work-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <p class="section-label">Our Work</p>
+          <h2 class="section-title" id="work-heading">Sample Engagements</h2>
+          <p class="section-desc">
+            The following are illustrative project profiles representative of the type of
+            engagements we pursue. <strong>Client details are placeholder — none are real clients.</strong>
+          </p>
+        </div>
+
+        <div class="work-grid">
+
+          <!-- Case Study 1 -->
+          <article class="work-card reveal" aria-labelledby="cs-1">
+            <div class="work-card-header">
+              <span class="work-placeholder-badge">Sample Case Study</span>
+              <span class="work-domain">E-Commerce</span>
+            </div>
+            <h3 class="work-title" id="cs-1">Retail Commerce Platform Rebuild</h3>
+            <p class="work-desc">
+              Migrated a regional retailer off a decade-old monolithic system to a
+              composable, headless e-commerce architecture. Result: dramatically faster
+              storefronts, easier product management, and a codebase the internal team
+              can own.
+            </p>
+            <ul class="work-outcomes" aria-label="Key outcomes">
+              <li>
+                <span class="outcome-metric">60%</span>
+                <span class="outcome-label">reduction in page load time</span>
+              </li>
+              <li>
+                <span class="outcome-metric">3×</span>
+                <span class="outcome-label">faster content updates for the team</span>
+              </li>
+            </ul>
+            <div class="chip-group" aria-label="Tech stack">
+              <span class="chip chip-mono">Next.js</span>
+              <span class="chip chip-mono">Node.js</span>
+              <span class="chip chip-mono">PostgreSQL</span>
+              <span class="chip chip-mono">AWS</span>
+            </div>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article class="work-card reveal" aria-labelledby="cs-2">
+            <div class="work-card-header">
+              <span class="work-placeholder-badge">Sample Case Study</span>
+              <span class="work-domain">Field Services</span>
+            </div>
+            <h3 class="work-title" id="cs-2">Field Service Mobile App</h3>
+            <p class="work-desc">
+              Built a cross-platform mobile application for a local HVAC service company
+              to manage technician dispatch, work orders, and customer sign-offs — replacing
+              paper forms entirely.
+            </p>
+            <ul class="work-outcomes" aria-label="Key outcomes">
+              <li>
+                <span class="outcome-metric">100%</span>
+                <span class="outcome-label">paperless field operations</span>
+              </li>
+              <li>
+                <span class="outcome-metric">40%</span>
+                <span class="outcome-label">fewer scheduling conflicts</span>
+              </li>
+            </ul>
+            <div class="chip-group" aria-label="Tech stack">
+              <span class="chip chip-mono">React Native</span>
+              <span class="chip chip-mono">Firebase</span>
+              <span class="chip chip-mono">Google Maps API</span>
+            </div>
+          </article>
+
+          <!-- Case Study 3 -->
+          <article class="work-card reveal" aria-labelledby="cs-3">
+            <div class="work-card-header">
+              <span class="work-placeholder-badge">Sample Case Study</span>
+              <span class="work-domain">Analytics</span>
+            </div>
+            <h3 class="work-title" id="cs-3">Business Intelligence Dashboard</h3>
+            <p class="work-desc">
+              Centralized reporting across five disconnected data sources for a regional
+              distribution company. Leadership went from weekly spreadsheet reviews to
+              real-time operational visibility.
+            </p>
+            <ul class="work-outcomes" aria-label="Key outcomes">
+              <li>
+                <span class="outcome-metric">5</span>
+                <span class="outcome-label">data sources unified into one view</span>
+              </li>
+              <li>
+                <span class="outcome-metric">Real-time</span>
+                <span class="outcome-label">KPI visibility for leadership</span>
+              </li>
+            </ul>
+            <div class="chip-group" aria-label="Tech stack">
+              <span class="chip chip-mono">Python</span>
+              <span class="chip chip-mono">dbt</span>
+              <span class="chip chip-mono">Snowflake</span>
+              <span class="chip chip-mono">React</span>
+            </div>
+          </article>
+
+          <!-- Case Study 4 -->
+          <article class="work-card reveal" aria-labelledby="cs-4">
+            <div class="work-card-header">
+              <span class="work-placeholder-badge">Sample Case Study</span>
+              <span class="work-domain">AI Integration</span>
+            </div>
+            <h3 class="work-title" id="cs-4">AI Document Processing Tool</h3>
+            <p class="work-desc">
+              Developed an LLM-powered document review system for a small legal services
+              firm — automatically extracting key clauses, deadlines, and action items
+              from contracts at a fraction of the manual effort.
+            </p>
+            <ul class="work-outcomes" aria-label="Key outcomes">
+              <li>
+                <span class="outcome-metric">80%</span>
+                <span class="outcome-label">reduction in manual review time</span>
+              </li>
+              <li>
+                <span class="outcome-metric">99%</span>
+                <span class="outcome-label">clause extraction accuracy</span>
+              </li>
+            </ul>
+            <div class="chip-group" aria-label="Tech stack">
+              <span class="chip chip-mono">Python</span>
+              <span class="chip chip-mono">OpenAI API</span>
+              <span class="chip chip-mono">FastAPI</span>
+              <span class="chip chip-mono">PostgreSQL</span>
+            </div>
+          </article>
+
+        </div><!-- /work-grid -->
+
+        <div class="work-cta reveal">
+          <p class="work-cta-text">Have a project in mind? Let's discuss what we can build together.</p>
+          <a href="mailto:admin@chandhini.com?subject=Project%20Inquiry%20%E2%80%94%20Chandhini%20Software%20Solutions"
+             class="btn btn-primary">
+            Discuss Your Project
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════ PROCESS ══════════ -->
+    <section class="section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <p class="section-label">How We Work</p>
+          <h2 class="section-title" id="process-heading">A Structured Path to Delivery</h2>
+          <p class="section-desc">
+            Every engagement follows a clear, transparent process designed to minimize
+            surprises and maximize outcomes.
+          </p>
+        </div>
+
+        <ol class="process-steps" aria-label="Engagement process steps">
+
+          <li class="process-step reveal">
+            <div class="step-number" aria-hidden="true">01</div>
+            <div class="step-content">
+              <h3 class="step-title">Discovery &amp; Requirements</h3>
+              <p class="step-desc">
+                We begin by deeply understanding your business goals, constraints, users,
+                and existing systems. No assumptions — only thorough questions and active listening.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="step-number" aria-hidden="true">02</div>
+            <div class="step-content">
+              <h3 class="step-title">Architecture &amp; Planning</h3>
+              <p class="step-desc">
+                A clear technical blueprint and project roadmap — technology choices,
+                milestones, risks, and a realistic timeline — before a single line of
+                production code is written.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="step-number" aria-hidden="true">03</div>
+            <div class="step-content">
+              <h3 class="step-title">Build &amp; Iterate</h3>
+              <p class="step-desc">
+                Structured sprint cycles with regular demos and check-ins. You see
+                real progress at every stage, with room for refinement based on your
+                feedback.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="step-number" aria-hidden="true">04</div>
+            <div class="step-content">
+              <h3 class="step-title">Quality Assurance &amp; Testing</h3>
+              <p class="step-desc">
+                Rigorous testing across browsers, devices, edge cases, and load scenarios.
+                Accessibility audits, security checks, and performance benchmarking are
+                standard — not optional.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="step-number" aria-hidden="true">05</div>
+            <div class="step-content">
+              <h3 class="step-title">Delivery &amp; Knowledge Transfer</h3>
+              <p class="step-desc">
+                Clean handoff with complete documentation, deployment runbooks, and a
+                knowledge-transfer session. Post-launch support available to ensure a
+                smooth go-live.
+              </p>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ══════════ FAQ ══════════ -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+
+        <div class="section-header reveal">
+          <p class="section-label">FAQ</p>
+          <h2 class="section-title" id="faq-heading">Common Questions</h2>
+          <p class="section-desc">
+            Answers to the questions we hear most often from prospective clients.
+          </p>
+        </div>
+
+        <div class="faq-list reveal" role="list">
+
+          <!-- Q1 -->
+          <div class="faq-item" role="listitem">
+            <button class="faq-trigger" aria-expanded="false"
+                    aria-controls="faq-ans-1" id="faq-btn-1">
+              <span>How does an engagement typically begin?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <p>
+                It starts with an introductory email. Share a brief overview of your project —
+                what you're building, your timeline, and any constraints. We'll schedule a
+                discovery conversation to get aligned on scope, then provide a written proposal
+                with pricing and a project plan. There's no pressure and no commitment required
+                to have that first conversation.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="faq-item" role="listitem">
+            <button class="faq-trigger" aria-expanded="false"
+                    aria-controls="faq-ans-2" id="faq-btn-2">
+              <span>Do you work with clients outside of Overland Park, KS?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>
+                Yes, absolutely. All client engagements are conducted remotely via video calls,
+                email, and async collaboration tools. We work comfortably with businesses across
+                the United States. Being based in Overland Park means we're in the Central time
+                zone, which works well for coordination with most U.S. teams.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="faq-item" role="listitem">
+            <button class="faq-trigger" aria-expanded="false"
+                    aria-controls="faq-ans-3" id="faq-btn-3">
+              <span>What types and sizes of projects do you take on?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>
+                We work with small businesses and local service companies on projects of all
+                sizes — from focused, two-week technical audits to multi-month product builds.
+                Our focus is on delivering real, measurable value: whether that's a new customer-
+                facing application, a modernized back-end, an AI-powered workflow, or a data
+                pipeline that makes your team's reporting effortless.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="faq-item" role="listitem">
+            <button class="faq-trigger" aria-expanded="false"
+                    aria-controls="faq-ans-4" id="faq-btn-4">
+              <span>How is communication handled during a project?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>
+                You'll never wonder what's happening with your project. Standard engagements
+                include weekly status updates, access to a shared project board, and scheduled
+                demo checkpoints where you can see working software — not slides. Urgent
+                questions are answered the same business day. We adapt the communication
+                cadence to what works best for your team.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q5 -->
+          <div class="faq-item" role="listitem">
+            <button class="faq-trigger" aria-expanded="false"
+                    aria-controls="faq-ans-5" id="faq-btn-5">
+              <span>Do you offer support after a project is delivered?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>
+                Yes. A post-launch support window is included in all project engagements to
+                address any issues that arise after go-live. For clients who need ongoing
+                support, maintenance retainers are available — providing a set number of hours
+                per month for bug fixes, feature iterations, dependency updates, and
+                infrastructure monitoring.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="faq-item" role="listitem">
+            <button class="faq-trigger" aria-expanded="false"
+                    aria-controls="faq-ans-6" id="faq-btn-6">
+              <span>What makes Chandhini Software Solutions different?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>
+                We're a focused, independent practice — meaning you work directly with the
+                engineer responsible for your project, not an account manager who relays messages.
+                We cover the full technology stack: design to deployment, front-end to AI/ML.
+                And we prioritize clarity: clear contracts, predictable communication, and
+                software that your team can actually maintain after we hand it off.
+              </p>
+            </div>
+          </div>
+
+        </div><!-- /faq-list -->
+      </div>
+    </section>
+
+    <!-- ══════════ CONTACT ══════════ -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+
+        <div class="contact-content reveal">
+          <p class="section-label">Get in Touch</p>
+          <h2 class="contact-title" id="contact-heading">
+            Ready to build something great?
+          </h2>
+          <p class="contact-desc">
+            Tell us about your project — the goals, the constraints, and the timeline.
+            We'll get back to you within one business day with thoughts on how we can help.
+          </p>
+
+          <div class="contact-cta-group">
+            <a href="mailto:admin@chandhini.com?subject=Project%20Inquiry%20%E2%80%94%20Chandhini%20Software%20Solutions&body=Hello%2C%0A%0AI%27d%20like%20to%20discuss%20a%20software%20project.%0A%0AProject%20overview%3A%0A%0ATimeline%3A%0A%0ABudget%20range%3A%0A%0AThank%20you"
+               class="btn btn-primary btn-lg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              Send an Email
+            </a>
+
+            <button class="btn btn-outline btn-lg" id="copyEmailBtn"
+                    aria-label="Copy email address to clipboard">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              Copy Email
+            </button>
+          </div>
+
+          <div class="contact-meta">
+            <span class="contact-meta-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              Overland Park, KS (Central Time)
+            </span>
+            <span class="contact-meta-sep" aria-hidden="true">·</span>
+            <span class="contact-meta-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Replies within 1 business day
+            </span>
+          </div>
+
+          <p class="contact-note">
+            Clicking "Send an Email" will open your default email client with a pre-filled
+            subject and message template. No form data is collected or stored.
+          </p>
+        </div>
+
+        <div class="contact-card reveal" aria-hidden="true">
+          <div class="contact-card-inner">
+            <div class="contact-card-logo">
+              <svg width="48" height="48" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="18" cy="18" r="16.5" stroke="white" stroke-width="2" opacity="0.4"/>
+                <path d="M25 11.5C22.8 9.9 20.1 9 17.2 9C11.6 9 7 13.5 7 18C7 22.5 11.6 27 17.2 27C20.1 27 22.8 26.1 25 24.5"
+                      stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="25" cy="11.5" r="2.5" fill="rgba(255,255,255,0.6)"/>
+                <circle cx="25" cy="24.5" r="2.5" fill="rgba(255,255,255,0.6)"/>
+                <circle cx="18" cy="18" r="2" fill="white"/>
+              </svg>
+            </div>
+            <p class="contact-card-name">Chandhini Software Solutions LLC</p>
+            <p class="contact-card-email">admin@chandhini.com</p>
+            <p class="contact-card-loc">Overland Park, KS · USA</p>
+            <div class="contact-card-divider"></div>
+            <p class="contact-card-tagline">Full-Stack. Full-Scale. Future-Ready.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a href="#" class="footer-logo-link" aria-label="Chandhini Software Solutions LLC — Back to top">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="18" cy="18" r="16.5" stroke="var(--accent)" stroke-width="2"/>
+            <path d="M25 11.5C22.8 9.9 20.1 9 17.2 9C11.6 9 7 13.5 7 18C7 22.5 11.6 27 17.2 27C20.1 27 22.8 26.1 25 24.5"
+                  stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="25" cy="11.5" r="2.5" fill="var(--accent-light)"/>
+            <circle cx="25" cy="24.5" r="2.5" fill="var(--accent-light)"/>
+            <circle cx="18" cy="18" r="2" fill="var(--accent)"/>
+          </svg>
+        </a>
+        <p class="footer-tagline">Full-Stack. Full-Scale. Future-Ready.</p>
+        <p class="footer-location">Overland Park, KS · United States</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <p class="footer-nav-heading">Navigation</p>
+        <ul role="list">
+          <li><a href="#services" class="footer-link">Services</a></li>
+          <li><a href="#work"     class="footer-link">Work</a></li>
+          <li><a href="#process"  class="footer-link">Process</a></li>
+          <li><a href="#faq"      class="footer-link">FAQ</a></li>
+          <li><a href="#contact"  class="footer-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <p class="footer-nav-heading">Contact</p>
+        <a href="mailto:admin@chandhini.com" class="footer-email">admin@chandhini.com</a>
+        <a href="mailto:admin@chandhini.com?subject=Project%20Inquiry%20%E2%80%94%20Chandhini%20Software%20Solutions"
+           class="btn btn-primary btn-sm footer-cta-btn">
+          Start a Project
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copy">
+          &copy; <span id="footerYear"></span> Chandhini Software Solutions LLC. All rights reserved.
+        </p>
+        <p class="footer-privacy">
+          This site uses no tracking cookies and collects no personal data.
+          Contact via email is your explicit consent to respond.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════ Toast Notification ════ -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span id="toastMessage">Email copied!</span>
+  </div>
+
+  <!-- ════ JS ════ -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
