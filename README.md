@@ -182,3 +182,5 @@ To make the site fully self-hosted (zero external requests), download the Inter 
 ---
 
 *Built with plain HTML · CSS · Vanilla JS — no frameworks required.*
+
+<!-- 2026-02-24 update -->
