@@ -220,3 +220,5 @@ To make the site fully self-hosted (zero external requests), download the Inter 
 <!-- 2026-04-14 update -->
 
 <!-- 2026-04-15 update -->
+
+<!-- 2026-04-17 update -->
